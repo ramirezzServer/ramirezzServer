@@ -13,7 +13,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=880&lines=Asprak+%26+Aslab+%40+EISD+Laboratory%2C+Telkom+University;Building+SIAGA%3A+early+warning+and+air+quality+for+West+Java;Go+%C2%B7+PostgreSQL+%C2%B7+NATS+JetStream+%C2%B7+Kubernetes;React+%C2%B7+TypeScript+%C2%B7+Laravel+%C2%B7+FastAPI;AWS+%C2%B7+Google+Cloud+%C2%B7+Docker+%C2%B7+k3s;From+Figma+to+production;Information+Systems+%40+Telkom+University" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=880&lines=Asprak+%26+Aslab+%40+EISD+Laboratory%2C+Telkom+University;Building+SIAGA%3A+early+warning+and+air+quality+for+West+Java;Go+%C2%B7+PostgreSQL+%C2%B7+NATS+JetStream+%C2%B7+Kubernetes;React+%C2%B7+TypeScript+%C2%B7+Laravel+%C2%B7+FastAPI;AWS+%C2%B7+Google+Cloud+%C2%B7+Docker+%C2%B7+k3s;From+Figma+to+production;Information+Systems+%40+Telkom+University" alt="Lab and practicum assistant at EISD, building SIAGA, Go, React, Laravel, cloud, Figma to production" />
 
 </div>
 
@@ -280,7 +280,7 @@ flowchart LR
   <img src="https://img.shields.io/badge/Protocol_Buffers-20232A?style=for-the-badge&logo=google&logoColor=white" alt="Protocol Buffers" />
   <img src="https://img.shields.io/badge/OpenAPI-20232A?style=for-the-badge&logo=openapiinitiative&logoColor=6BA539" alt="OpenAPI" />
   <img src="https://img.shields.io/badge/Laravel_Sanctum-20232A?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel Sanctum" />
-  <img src="https://img.shields.io/badge/Microservices-20232A?style=for-the-badge&logo=graphql&logoColor=E10098" alt="Microservices" />
+  <img src="https://img.shields.io/badge/Microservices-20232A?style=for-the-badge&logoColor=white" alt="Microservices" />
 </p>
 </details>
 
@@ -357,7 +357,7 @@ flowchart LR
 <details open>
 <summary><b>Tooling</b></summary>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,pnpm,vitest,postman,vscode&theme=dark" alt="Tooling" />
+  <img src="https://skillicons.dev/icons?i=git,github,pnpm,vscode&theme=dark" alt="Tooling" />
   <br/>
   <img src="https://img.shields.io/badge/Turborepo-20232A?style=for-the-badge&logo=turborepo&logoColor=EF4444" alt="Turborepo" />
 </p>
@@ -402,7 +402,7 @@ flowchart LR
 
 ## GitHub Stats
 
-<div align="center"> <img height="185em" src="https://github-readme-stats-salesp07.vercel.app/api?username=ramirezzServer&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=c9d1d9" alt="GitHub stats" /> <img height="185em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=ramirezzServer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8&title_color=a78bfa&text_color=c9d1d9&hide=jupyter%20notebook" alt="Top languages" /> <img src="https://streak-stats.demolab.com?user=ramirezzServer&theme=tokyonight-duo&hide_border=true&background=0d1117&stroke=7c3aed&ring=a78bfa&fire=F97316&currStreakLabel=a78bfa&sideLabels=a78bfa" alt="GitHub streak" /> <img src="./metrics/isocalendar.svg" alt="Isometric contribution calendar" /> <img src="./metrics/overview.svg" alt="GitHub overview" /> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramirezzServer/ramirezzServer/output/github-contribution-grid-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramirezzServer/ramirezzServer/output/github-contribution-grid-snake.svg" /> <img alt="Contribution snake" src="https://raw.githubusercontent.com/ramirezzServer/ramirezzServer/output/github-contribution-grid-snake-dark.svg" /> </picture> </div>
+<div align="center"> <img height="185" src="https://github-readme-stats-salesp07.vercel.app/api?username=ramirezzServer&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=c9d1d9" alt="GitHub stats" /> <img height="185" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=ramirezzServer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8&title_color=a78bfa&text_color=c9d1d9&hide=jupyter%20notebook" alt="Top languages" /> <img src="https://streak-stats.demolab.com?user=ramirezzServer&theme=tokyonight-duo&hide_border=true&background=0d1117&stroke=7c3aed&ring=a78bfa&fire=F97316&currStreakLabel=a78bfa&sideLabels=a78bfa" alt="GitHub streak" /> <img src="./metrics/isocalendar.svg" alt="Isometric contribution calendar" /> <img src="./metrics/overview.svg" alt="GitHub overview" /> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ramirezzServer/ramirezzServer/output/github-contribution-grid-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ramirezzServer/ramirezzServer/output/github-contribution-grid-snake.svg" /> <img alt="Contribution snake" src="https://raw.githubusercontent.com/ramirezzServer/ramirezzServer/output/github-contribution-grid-snake-dark.svg" /> </picture> </div>
 
 ---
 
